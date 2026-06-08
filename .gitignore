@@ -1,6 +1,8 @@
 # WESAD raw data — too large for version control (~2 GB)
-data/raw/
-data/processed/
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
 WESAD.zip
 
 # Python
